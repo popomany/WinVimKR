@@ -10,7 +10,7 @@ Use Vim shortcuts for navigation, selection, editing and search across Windows a
 
 ### 모드 표시와 숨김 설정 · Mode badge
 
-![한글, 영문, Normal 모드 전환과 입력 중 자동 숨김, 항상 숨김, 다시 표시하는 장면](assets/badge.gif)
+![The badge switches from Korean to English to Normal, disappears during typing, returns after a pause, then turns off and back on.](assets/badge-en.gif)
 
 Normal에서 `CapsLock`을 누르면 **항상 보임 → 자동 숨김 → 항상 숨김** 순으로 바뀝니다. 자동 숨김에서는 입력을 멈추면 0.8초 뒤에 표시가 돌아옵니다.
 
@@ -18,7 +18,7 @@ The badge beside the caret shows **한** for Korean input, **Aa** for English an
 
 ### 가로커서만 사용하기 · Underline only
 
-![모드 표시를 숨긴 채 가로커서 색이 바뀌고 h와 l로 좌우로 이동하는 장면](assets/cursor.gif)
+![The underline changes from red to light blue to orange, then moves left with h and right with l while the badge stays hidden.](assets/cursor-en.gif)
 
 모드 표시를 숨겨도 가로커서는 남습니다. 한글은 **빨간색**, 영문은 **하늘색**, Normal은 **주황색**입니다. 가로커서도 숨기려면 트레이 메뉴에서 **Vim 커서 표시**를 끄세요.
 

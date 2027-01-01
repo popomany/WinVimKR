@@ -8,13 +8,13 @@
 
 ### Show or hide the mode badge
 
-![The badge switches from Korean to English to Normal, disappears during typing, returns after a pause, then turns off and back on.](assets/badge.gif)
+![The badge switches from Korean to English to Normal, disappears during typing, returns after a pause, then turns off and back on.](assets/badge-en.gif)
 
 The badge beside the caret shows **한** for Korean input, **Aa** for English and **X** for Normal mode. Press `CapsLock` in Normal mode to cycle through **Always show → Auto-hide → Always hide**. Auto-hide brings the badge back 0.8 seconds after you stop typing.
 
 ### Keep just the underline
 
-![The underline changes from red to light blue to orange, then moves left with h and right with l while the badge stays hidden.](assets/cursor.gif)
+![The underline changes from red to light blue to orange, then moves left with h and right with l while the badge stays hidden.](assets/cursor-en.gif)
 
 With the badge hidden, the underline still shows your input state. It turns **red** for Korean, **light blue** for English and **orange** for Normal and other command modes. To hide it too, right-click the AutoHotkey tray icon and uncheck **Vim 커서 표시** (Show Vim cursor).
 
