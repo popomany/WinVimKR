@@ -4,9 +4,19 @@
 
 Vim-style navigation and editing on Windows, with Korean IME support and a caret-side mode indicator.
 
-| 한글 입력 | 영문 입력 | Normal |
-| :---: | :---: | :---: |
-| ![한](Korean-150.png) | ![Aa](English-150.png) | ![X](Normal-150.png) |
+## 실제 동작
+
+### 모드 표시와 숨김 설정
+
+![한글, 영문, Normal 모드 전환과 입력 중 자동 숨김, 항상 숨김, 다시 표시하는 장면](assets/badge.gif)
+
+Normal에서 `CapsLock`을 누르면 **항상 보임 → 자동 숨김 → 항상 숨김** 순으로 바뀝니다. 자동 숨김에서는 입력을 멈추면 0.8초 뒤에 표시가 돌아옵니다.
+
+### 가로커서만 사용하기
+
+![모드 표시를 숨긴 채 가로커서 색이 바뀌고 h와 l로 좌우로 이동하는 장면](assets/cursor.gif)
+
+모드 표시를 숨겨도 가로커서는 남습니다. 한글은 **빨간색**, 영문은 **하늘색**, Normal은 **주황색**입니다. 가로커서도 숨기려면 트레이 메뉴에서 **Vim 커서 표시**를 끄세요.
 
 ## 1분 사용법
 
