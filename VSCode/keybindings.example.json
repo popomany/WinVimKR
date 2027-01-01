@@ -1,0 +1,89 @@
+[
+  {
+    "key": "ctrl+alt+shift+f1",
+    "command": "cursorWordStartRightSelect",
+    "when": "editorTextFocus && !editorHasMultipleSelections"
+  },
+  {
+    "key": "ctrl+alt+shift+f12",
+    "command": "cursorWordEndRightSelect",
+    "when": "editorTextFocus && !editorHasMultipleSelections"
+  },
+  {
+    "key": "ctrl+alt+shift+f9",
+    "command": "cursorWordStartRight",
+    "when": "editorTextFocus"
+  },
+  {
+    "key": "ctrl+alt+shift+f8",
+    "command": "cursorWordEndRight",
+    "when": "editorTextFocus"
+  },
+  {
+    "key": "ctrl+alt+shift+f7",
+    "command": "cursorWordStartLeft",
+    "when": "editorTextFocus"
+  },
+  {
+    "key": "ctrl+alt+shift+f6",
+    "command": "cursorColumnSelectLeft",
+    "when": "editorTextFocus && editorHasSelection"
+  },
+  {
+    "key": "ctrl+alt+shift+f5",
+    "command": "runCommands",
+    "when": "editorTextFocus && !editorReadonly && !editorHasMultipleSelections",
+    "args": {
+      "commands": [
+        "cancelSelection",
+        "expandLineSelection",
+        "editor.action.clipboardCutAction"
+      ]
+    }
+  },
+  {
+    "key": "ctrl+alt+shift+f4",
+    "command": "runCommands",
+    "when": "editorTextFocus && !editorHasMultipleSelections",
+    "args": {
+      "commands": [
+        "cancelSelection",
+        "expandLineSelection",
+        "editor.action.clipboardCopyAction",
+        "cursorLeft"
+      ]
+    }
+  },
+  {
+    "key": "ctrl+alt+shift+f3",
+    "command": "runCommands",
+    "when": "editorTextFocus && !editorReadonly && !editorHasMultipleSelections",
+    "args": {
+      "commands": [
+        "cursorLineEnd",
+        "editor.action.clipboardPasteAction"
+      ]
+    }
+  },
+  {
+    "key": "ctrl+alt+shift+f2",
+    "command": "runCommands",
+    "when": "editorTextFocus && !editorReadonly && !editorHasMultipleSelections",
+    "args": {
+      "commands": [
+        "cursorLineStart",
+        "editor.action.clipboardPasteAction"
+      ]
+    }
+  },
+  {
+    "key": "ctrl+alt+shift+f10",
+    "command": "editor.action.clipboardCopyAction",
+    "when": "editorTextFocus && editorHasSelection"
+  },
+  {
+    "key": "ctrl+alt+shift+f11",
+    "command": "cursorLeft",
+    "when": "editorTextFocus && editorHasSelection"
+  }
+]
