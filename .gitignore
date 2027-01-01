@@ -2,6 +2,8 @@
 !/.gitignore
 !/.gitattributes
 !/README.md
+!/README.en.md
+!/GUIDE.en.md
 !/GUIDE.ko.md
 !/LICENSE
 !/VimMode.ahk
