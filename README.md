@@ -56,6 +56,7 @@ With the badge hidden, the underline still shows your input state. It turns **re
 | --- | --- | --- |
 | `Ctrl+[` | Normal 진입 또는 선택 취소 | Enter Normal mode or cancel a selection |
 | `i` 또는 마우스 왼쪽 클릭 | Insert로 복귀 | Return to Insert mode with `i` or a left click |
+| 한영 키 · Hangul key | Windows의 한영 전환 기능 그대로 사용 | Use the keyboard’s native Korean/English toggle |
 | `Shift+Space` | 짧게 눌러 한영 전환 | Tap to switch between Korean and English |
 | `CapsLock` | Normal에서 모드 표시 방식을 순환 | Cycle badge visibility in Normal mode |
 | `v` · `Shift+V` · `Ctrl+V` | Normal에서 문자·줄·블록 선택 | Select characters, lines or a rectangular block |

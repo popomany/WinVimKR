@@ -38,6 +38,7 @@ With the badge hidden, the underline still shows your input state. It turns **re
 | --- | --- |
 | `Ctrl+[` | Enter Normal mode or cancel a selection |
 | `i` or left click | Return to Insert mode |
+| Physical Hangul key | Use the keyboard’s native Korean/English toggle |
 | `Shift+Space` | Tap to switch between Korean and English |
 | `CapsLock` | Cycle badge visibility in Normal mode |
 | `w` · `b` · `e` | Move by word |
