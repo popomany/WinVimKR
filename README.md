@@ -2,13 +2,13 @@
 
 **한국어 · English** · [English only](README.en.md) · [한국어 사용 설명서](GUIDE.ko.md) · [English command reference](GUIDE.en.md)
 
-**Windows 어디서나 쓰는 Vim 단축키**
+**Windows 앱에서 Vi/Vim 명령으로 텍스트 편집하기**
 
-메모장에서 브라우저 입력창으로, 다시 VS Code로 옮겨도 같은 키로 이동하고 텍스트를 선택·편집·검색하세요. 한글을 입력하다가도 `Ctrl+[`를 누르면 바로 Normal 모드로 전환됩니다. 단축키는 Windows 전역에서 작동하며, 블록 선택과 덮어쓰기 등 일부 명령은 편집기 지원이 필요합니다.
+Vim을 따로 실행하지 않고 메모장, 브라우저 입력창, VS Code에서 익숙한 Vi/Vim 명령을 사용하세요. 한글을 입력하다가도 `Ctrl+[`로 Normal 모드에 들어가 `yy`로 한 줄을 복사하고 `p`로 아래에 붙여넣거나 `dd`로 한 줄을 잘라낼 수 있습니다. 이동·선택·편집·검색 명령은 Windows 전역에서 사용할 수 있으며, 블록 선택과 덮어쓰기는 지원되는 편집기에서만 동작합니다.
 
-**System-wide Vim shortcuts for Windows**
+**Vim-style editing across Windows apps**
 
-Move between Notepad, browser text fields and VS Code with the same shortcuts for navigation, selection, editing and search. Press `Ctrl+[` to enter Normal mode even while typing Korean. WinVimKR runs globally through AutoHotkey v2. Some commands, including block selection and overwrite, require a supported editor.
+Use familiar Vi/Vim commands directly in Notepad, browser text fields and VS Code without opening Vim. Press `Ctrl+[` to enter Normal mode, even while typing Korean. Copy a line with `yy`, paste it below with `p`, or cut a line with `dd`. WinVimKR runs system-wide through AutoHotkey v2. Block selection and overwrite require a supported editor.
 
 [다운로드 · Download ZIP](https://github.com/popomany/WinVimKR/releases/latest/download/WinVimKR.zip) · [릴리스 · Releases](https://github.com/popomany/WinVimKR/releases)
 
@@ -50,7 +50,7 @@ With the badge hidden, the underline still shows your input state. It turns **re
 
 > **Modes persist across windows.** In Normal mode, `x` sends Delete even in File Explorer. Press `i` before leaving your editor. To stop WinVimKR, right-click the AutoHotkey tray icon and select **Exit**.
 
-## 자주 쓰는 Vim 단축키 · Common shortcuts
+## 자주 쓰는 Vim 명령 · Common Vim commands
 
 | 키 · Key | 동작 | Action |
 | --- | --- | --- |

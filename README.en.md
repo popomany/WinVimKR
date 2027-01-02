@@ -2,9 +2,9 @@
 
 [한국어](README.md) · **English** · [Command reference](GUIDE.en.md)
 
-**System-wide Vim shortcuts for Windows**
+**Vim-style editing across Windows apps**
 
-Move between Notepad, browser text fields and VS Code with the same shortcuts for navigation, selection, editing and search. Press `Ctrl+[` to enter Normal mode even while typing Korean. WinVimKR runs globally through AutoHotkey v2. Some commands, including block selection and overwrite, require a supported editor.
+Use familiar Vi/Vim commands directly in Notepad, browser text fields and VS Code without opening Vim. Press `Ctrl+[` to enter Normal mode, even while typing Korean. Copy a line with `yy`, paste it below with `p`, or cut a line with `dd`. WinVimKR runs system-wide through AutoHotkey v2. Block selection and overwrite require a supported editor.
 
 [Download ZIP](https://github.com/popomany/WinVimKR/releases/latest/download/WinVimKR.zip) · [Releases](https://github.com/popomany/WinVimKR/releases)
 
@@ -32,7 +32,7 @@ With the badge hidden, the underline still shows your input state. It turns **re
 
 > **Modes persist across windows.** In Normal mode, `x` sends Delete even in File Explorer. Press `i` before leaving your editor. To stop WinVimKR, right-click the AutoHotkey tray icon and select **Exit**.
 
-## Common shortcuts
+## Common Vim commands
 
 | Shortcut | Action |
 | --- | --- |
