@@ -2,7 +2,11 @@
 
 [한국어](README.md) · **English** · [Command reference](GUIDE.en.md)
 
-**Use Vim shortcuts to navigate, select, edit and search across Windows apps.** Press `Ctrl+[` to enter Normal mode even while typing Korean. WinVimKR runs on AutoHotkey v2 and supports a subset of Vim commands.
+**System-wide Vim shortcuts for Windows**
+
+Move between Notepad, browser text fields and VS Code with the same shortcuts for navigation, selection, editing and search. Press `Ctrl+[` to enter Normal mode even while typing Korean. WinVimKR runs globally through AutoHotkey v2. Some commands, including block selection and overwrite, require a supported editor.
+
+[Download ZIP](https://github.com/popomany/WinVimKR/releases/latest/download/WinVimKR.zip) · [Releases](https://github.com/popomany/WinVimKR/releases)
 
 ## See it in action
 
@@ -21,7 +25,7 @@ With the badge hidden, the underline still shows your input state. It turns **re
 ## Install and run
 
 1. Install [AutoHotkey v2](https://www.autohotkey.com/) on 64-bit Windows.
-2. [Download the project ZIP](https://github.com/popomany/WinVimKR/archive/refs/heads/main.zip) and extract the entire folder somewhere you can write files.
+2. [Download the project ZIP](https://github.com/popomany/WinVimKR/releases/latest/download/WinVimKR.zip) and extract the entire folder somewhere you can write files.
 3. Exit any other copy of VimMode or utility that intercepts `Shift+Space`.
 4. Double-click **VimMode.ahk**. Two processes start automatically. One handles keyboard input and the other manages the indicators and input language.
 5. Try it in a scratch document with a few lines of text. Press `Ctrl+[`, use `h j k l` to move, then press `i` to resume typing.

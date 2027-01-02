@@ -2,9 +2,15 @@
 
 **한국어 · English** · [English only](README.en.md) · [한국어 사용 설명서](GUIDE.ko.md) · [English command reference](GUIDE.en.md)
 
-**한글을 입력하다가도 `Ctrl+[`를 누르면 Windows 앱에서 Vim 단축키로 커서를 이동하고 텍스트를 선택·편집·검색할 수 있습니다.**
+**Windows 어디서나 쓰는 Vim 단축키**
 
-Use Vim shortcuts for navigation, selection, editing and search across Windows apps, with Korean IME support and a mode indicator beside the caret. [Read the English guide →](README.en.md)
+메모장에서 브라우저 입력창으로, 다시 VS Code로 옮겨도 같은 키로 이동하고 텍스트를 선택·편집·검색하세요. 한글을 입력하다가도 `Ctrl+[`를 누르면 바로 Normal 모드로 전환됩니다. 단축키는 Windows 전역에서 작동하며, 블록 선택과 덮어쓰기 등 일부 명령은 편집기 지원이 필요합니다.
+
+**System-wide Vim shortcuts for Windows**
+
+Move between Notepad, browser text fields and VS Code with the same shortcuts for navigation, selection, editing and search. Press `Ctrl+[` to enter Normal mode even while typing Korean. WinVimKR runs globally through AutoHotkey v2. Some commands, including block selection and overwrite, require a supported editor.
+
+[다운로드 · Download ZIP](https://github.com/popomany/WinVimKR/releases/latest/download/WinVimKR.zip) · [릴리스 · Releases](https://github.com/popomany/WinVimKR/releases)
 
 ## 실제 동작 · Demo
 
@@ -27,7 +33,7 @@ With the badge hidden, the underline still shows your input state. It turns **re
 ## 설치와 실행 · Install and run
 
 1. Windows 64비트 PC에 [AutoHotkey v2](https://www.autohotkey.com/)를 설치합니다.
-2. [프로젝트 ZIP](https://github.com/popomany/WinVimKR/archive/refs/heads/main.zip)을 내려받아 쓰기 가능한 폴더에 압축을 풉니다.
+2. [프로젝트 ZIP](https://github.com/popomany/WinVimKR/releases/latest/download/WinVimKR.zip)을 내려받아 쓰기 가능한 폴더에 압축을 풉니다.
 3. 기존 VimMode 스크립트나 Shift+Space를 가로채는 다른 프로그램이 있다면 먼저 종료합니다.
 4. **VimMode.ahk**를 더블클릭합니다. 키 처리와 화면 표시를 담당하는 두 프로세스가 실행됩니다.
 5. 메모장의 빈 문서에 두 줄을 입력한 뒤 `Ctrl+[`를 누릅니다. `h`, `j`, `k`, `l`로 이동하고 `i`로 입력을 재개합니다.
@@ -37,7 +43,7 @@ With the badge hidden, the underline still shows your input state. It turns **re
 ### English setup
 
 1. Install [AutoHotkey v2](https://www.autohotkey.com/) on 64-bit Windows.
-2. [Download the project ZIP](https://github.com/popomany/WinVimKR/archive/refs/heads/main.zip) and extract the entire folder somewhere you can write files.
+2. [Download the project ZIP](https://github.com/popomany/WinVimKR/releases/latest/download/WinVimKR.zip) and extract the entire folder somewhere you can write files.
 3. Exit any other copy of VimMode or utility that intercepts `Shift+Space`.
 4. Double-click **VimMode.ahk**. Two processes start automatically. One handles keyboard input and the other manages the indicators and input language.
 5. Try it in a scratch document with a few lines of text. Press `Ctrl+[`, use `h j k l` to move, then press `i` to resume typing.
